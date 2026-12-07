@@ -3,8 +3,8 @@
 
 int main(){
 
-    char X[] = "ABCDGH";
-    char Y[] = "AEDFHR";
+    char X[] = "AGCTAC";
+    char Y[] = "GACTAC";
 
     int m = strlen(X);
     int n = strlen(Y);
