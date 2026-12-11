@@ -1,8 +1,8 @@
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-class DivideByZeroException extends Exception{
-    public DivideByZeroException (String message){
+class DivideByZeroException extends Exception {
+    public DivideByZeroException(String message) {
         super(message);
     }
 }
